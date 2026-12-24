@@ -1,3 +1,4 @@
+import Surafel from "../assets/surafel.png";
 import {
   SiFlutter,
   SiSpringboot,
@@ -90,7 +91,7 @@ function Home() {
           <div className="portrait-orbit"></div>
           <img
             className="portrait"
-            src="src/assets/surafel.png"
+            src={Surafel}
             alt="Portrait of Surafel Mesfin, Software developer"
           />
           <div className="code-card">
