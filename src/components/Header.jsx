@@ -2,16 +2,28 @@ import { useEffect } from "react";
 function Header() {
   useEffect(() => {
     const menuToggle = document.querySelector(".menu-toggle");
-
+    const navLinks = document.querySelector(".nav-links");
     const handleToggle = () => {
       const isOpen = navLinks?.classList.toggle("open");
       menuToggle?.setAttribute("aria-expanded", String(isOpen));
     };
+    const handleLinkClick = () => {
+      navLinks?.classList.remove("open");
+      menuToggle?.setAttribute("aria-expanded", "false");
+    };
 
     menuToggle?.addEventListener("click", handleToggle);
 
+        const links = navLinks?.querySelectorAll("a");
+        links?.forEach((link) => {
+          link.addEventListener("click", handleLinkClick);
+        });
+
     return () => {
       menuToggle?.removeEventListener("click", handleToggle);
+       links?.forEach((link) => {
+         link.removeEventListener("click", handleLinkClick);
+       });
     };
   }, []);
   return (
