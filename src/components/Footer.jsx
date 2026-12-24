@@ -1,4 +1,4 @@
-import { FaGithub, FaInstagram, FaLinkedin} from "react-icons/fa";
+import { FaGithub,  FaLinkedin} from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 function Footer() {
   return (
@@ -31,19 +31,12 @@ function Footer() {
             >
               <FaXTwitter />
             </a>
-            <a
-              href="https://www.instagram.com/bob.surafel?lqvp=Mm1wbmt0NjJzdnZs"
-              aria-label="Instagram"
-              target="_blank"
-              rel="noopener noreferer"
-            >
-              <FaInstagram />
-            </a>
+        
           </div>
           <a href="mailto:surafelmesfin123@gmail.com">
             ✉ surafelmesfin123@gmail.com
           </a>
-          <a href="tel:+251940311937">♧ +251 940311937</a>
+          {/* <a href="">♧</a> */}
         </div>
         <div className="site-rights">
           <p>
